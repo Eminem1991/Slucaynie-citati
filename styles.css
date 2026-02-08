@@ -1,24 +1,46 @@
 body {
   font-family: Arial, sans-serif;
-  background-color: #f0f0f0;
+  background-color: #121212; /* чёрный фон */
+  color: #ffffff; /* белый текст */
 }
 
 .container {
   max-width: 600px;
   margin: 50px auto;
   text-align: center;
+  background-color: #1e1e1e; /* тёмно-серый блок */
+  padding: 30px;
+  border-radius: 12px;
 }
 
-button {
+.quote {
+  color: #e0e0e0;
+  font-style: italic;
+}
+
+.btn {
   padding: 10px 20px;
   font-size: 16px;
-  background-color: #007bff;
-  color: #fff;
+  background-color: #ffffff; /* белая кнопка */
+  color: #121212; /* чёрный текст */
   border: none;
   cursor: pointer;
   border-radius: 10px;
+  transition: 0.3s;
 }
 
 button:hover {
-  background-color: #0056b3;
+  background-color: #cccccc;
+}
+
+#quote-author {
+  display: block;
+  margin-top: 20px;
+}
+
+.quote::before {
+  content: '“';
+}
+.quote::after {
+  content: '”';
 }
