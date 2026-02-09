@@ -1,46 +1,59 @@
 body {
   font-family: Arial, sans-serif;
-  background-color: #121212; /* чёрный фон */
-  color: #ffffff; /* белый текст */
+  background-color: #333; /* Dark background color */
+  color: #fff; /* Text color */
 }
 
 .container {
   max-width: 600px;
   margin: 50px auto;
   text-align: center;
-  background-color: #1e1e1e; /* тёмно-серый блок */
-  padding: 30px;
-  border-radius: 12px;
-}
-
-.quote {
-  color: #e0e0e0;
-  font-style: italic;
 }
 
 .btn {
   padding: 10px 20px;
   font-size: 16px;
-  background-color: #ffffff; /* белая кнопка */
-  color: #121212; /* чёрный текст */
+  background-color: #007bff;
+  color: #fff;
   border: none;
   cursor: pointer;
   border-radius: 10px;
-  transition: 0.3s;
 }
 
-button:hover {
-  background-color: #cccccc;
+.btn:hover {
+  background-color: #0056b3;
 }
 
-#quote-author {
-  display: block;
-  margin-top: 20px;
+#toggle-favorite-btn {
+  display: none;
+}
+
+.quote {
+  font-style: italic;
+}
+
+.quote::after {
+  content: '"';
 }
 
 .quote::before {
-  content: '“';
+  content: '"';
 }
-.quote::after {
-  content: '”';
+.favorites-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.favorite-card {
+  background-color: #f9f9f9;
+  color: darkslategray;
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 8px;
+  width: 25%;
+}
+
+.author {
+  font-style: italic;
 }
