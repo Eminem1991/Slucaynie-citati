@@ -18,8 +18,6 @@ function generateRandomQuote() {
   toggleFavoriteBtn.textContent = randomQuote.isFavorite
     ? 'Remove from favorites'
     : 'Add to favorites';
-
-  toggleFavoriteBtn.style.display = 'inline-block';
 }
 
 function toggleFavorite() {
